@@ -1,6 +1,6 @@
 /* =======================================================
    GAME SLIME LOMPAT HURUF - STYLESHEET RESMI
-   Tema Buku Tulis Kotak-Kotak & Dunia Jeli Pastel Lucu
+   Tema Dunia Jeli Pastel Lucu
    Responsif HP Portrait (Chrome Android), Landscape & Desktop
    ======================================================= */
 
@@ -62,9 +62,7 @@ html, body {
    ======================================================= */
 .top-panel {
   background-color: #ffffff !important;
-  background-image: 
-    linear-gradient(rgba(203, 213, 225, 0.45) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(203, 213, 225, 0.45) 1px, transparent 1px) !important;
+  background-image: none !important;
   background-size: 16px 16px !important;
   border-bottom: 2.5px solid #1e293b !important;
   box-shadow: 0 3px 0 rgba(30, 41, 59, 0.12) !important;
@@ -856,9 +854,7 @@ html, body {
 #gameOverModal > div,
 #rulesModal > div {
   background-color: #ffffff !important;
-  background-image: 
-    linear-gradient(rgba(203, 213, 225, 0.45) 1.5px, transparent 1.5px),
-    linear-gradient(90deg, rgba(203, 213, 225, 0.45) 1.5px, transparent 1.5px) !important;
+  background-image: none !important;
   background-size: 18px 18px !important;
   border: 4px solid #1e293b !important;
   box-shadow: 8px 8px 0 #1e293b !important;

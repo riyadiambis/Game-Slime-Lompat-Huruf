@@ -12,3 +12,12 @@ Game web edukasi lompat-lompat voxel 3D yang dirancang untuk membantu anak-anak 
 ## Demo
 Mainkan langsung secara gratis di GitHub Pages:  
 [https://riyadiambis.github.io/Game-Slime-Lompat-Huruf/](https://riyadiambis.github.io/Game-Slime-Lompat-Huruf/)
+
+## Membangun ulang css/tailwind.css
+
+Hanya perlu kalau menambah kelas Tailwind baru di `index.html` atau `js/`:
+
+```
+printf '@tailwind base;@tailwind components;@tailwind utilities;' > /tmp/in.css
+npx tailwindcss@3.4.17 --content "./index.html,./js/*.js" -i /tmp/in.css -o css/tailwind.css --minify
+```

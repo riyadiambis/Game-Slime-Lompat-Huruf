@@ -223,8 +223,20 @@ function pickNextTargetWord() {
   state.currentWordObj = remaining[Math.floor(Math.random() * remaining.length)];
   state.collectedSlots = ["", "", "", ""];
   state.pendingLetterRespawns = [];
+  rerollLettersAhead();
   refreshExistingRowLetters();
   updateHUD();
+}
+
+// Baris di depan dibuat memakai kata sebelumnya (atau kata pertama kamus saat game baru mulai),
+// jadi hurufnya diundi ulang supaya cocok dengan kata yang sekarang.
+function rerollLettersAhead() {
+  for (const [r, rowData] of state.rows) {
+    if (r <= state.player.row) continue;
+    for (const tile of rowData.tiles) {
+      if (tile.item && tile.item.type === "letter") tile.item.char = pickSpawnLetter();
+    }
+  }
 }
 
 function refreshExistingRowLetters() {

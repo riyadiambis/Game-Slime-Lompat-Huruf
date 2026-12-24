@@ -4,7 +4,7 @@
 const WORD_BANK = [
   { word: "BOLA", clue: "Benda bundar untuk olahraga sepak atau basket" },
   { word: "BUKU", clue: "Kumpulan lembar kertas berisi bacaan ilmu" },
-  { word: "KOPI", clue: "Minuman hangat berkafein teman begadang" },
+  { word: "KOPI", clue: "Minuman hitam hangat yang sering diminum ayah" },
   { word: "LARI", clue: "Melangkahkan kaki dengan kecepatan tinggi" },
   { word: "KAYU", clue: "Bahan keras yang berasal dari batang pohon" },
   { word: "NASI", clue: "Makanan pokok masyarakat Indonesia dari beras" },

@@ -4,11 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Game Slime Lompat Huruf - Susun Kata 4 Huruf</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261016_2">
+  <link rel="stylesheet" href="css/style.css?v=20261225">
+  <!-- Hasil kompilasi Tailwind 3.4.17. Kalau menambah kelas baru, bangun ulang (lihat README). -->
+  <link rel="stylesheet" href="css/tailwind.css?v=20261225">
 </head>
 <body class="game-body select-none">
 
@@ -213,28 +214,28 @@
 
             <div class="space-y-3.5 my-4 text-xs sm:text-sm">
               <div>
-                <label class="block text-slate-800 font-bold mb-1">1. Mode Kata</label>
+                <label class="block text-slate-800 font-bold mb-1">Mode kata</label>
                 <select id="selectGameMode" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="quest">Target Kata + Petunjuk (Sesuai Misi)</option>
                   <option value="free">Bebas Rangkai (Ambil 4 Huruf Apa Saja)</option>
                 </select>
               </div>
 
-              <div>
+              <div class="hidden">
                 <label class="block text-slate-800 font-bold mb-1">2. Urutan Huruf</label>
                 <select id="selectOrderRule" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="strict" selected>Harus Berurutan (1 → 2 → 3 → 4)</option>
                 </select>
               </div>
 
-              <div>
+              <div class="hidden">
                 <label class="block text-slate-800 font-bold mb-1">3. Konsekuensi Salah Huruf</label>
                 <select id="selectPenaltyRule" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="none" selected>Ramah Anak: Huruf Ditelan Tanpa Hukuman</option>
                 </select>
               </div>
 
-              <div>
+              <div class="hidden">
                 <label class="block text-slate-800 font-bold mb-1">4. Penanda Huruf Target di Lantai</label>
                 <select id="selectHighlightHint" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="off" selected>Nonaktif (Murni Membaca Sendiri)</option>
@@ -242,7 +243,7 @@
               </div>
 
               <div>
-                <label class="block text-slate-800 font-bold mb-1">5. Papan Runtuh (Pink)</label>
+                <label class="block text-slate-800 font-bold mb-1">Papan runtuh (merah muda)</label>
                 <select id="selectCrumbleTiles" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="off" selected>Nonaktif (Lebih Mudah)</option>
                   <option value="on">Aktif (Papan Runtuh Saat Diinjak)</option>
@@ -250,7 +251,7 @@
               </div>
 
               <div>
-                <label class="block text-slate-800 font-bold mb-1">6. Kecepatan Monster</label>
+                <label class="block text-slate-800 font-bold mb-1">Kecepatan monster</label>
                 <select id="selectMonsterSpeed" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="very_slow" selected>🐌 Sangat Pelan</option>
                   <option value="slow">🐢 Pelan</option>
@@ -260,7 +261,7 @@
               </div>
 
               <div>
-                <label class="block text-slate-800 font-bold mb-1">7. Nyawa</label>
+                <label class="block text-slate-800 font-bold mb-1">Nyawa</label>
                 <select id="selectLivesMode" class="w-full bg-slate-50 border-2 border-slate-800 rounded-xl px-3 py-2 text-slate-900 font-bold focus:outline-none">
                   <option value="off" selected>Nonaktif (Tanpa Nyawa, Tidak Bisa Kalah oleh Monster)</option>
                   <option value="on">Aktif (3 Nyawa ❤️)</option>
@@ -298,10 +299,10 @@
   </div>
 
   <!-- Game Scripts -->
-  <script src="js/words.js?v=20261016"></script>
-  <script src="js/audio.js?v=20261016"></script>
-  <script src="js/game.js?v=20261016"></script>
-  <script src="js/render.js?v=20261016_2"></script>
-  <script src="js/main.js?v=20261016_2"></script>
+  <script src="js/words.js?v=20261225"></script>
+  <script src="js/audio.js?v=20261225"></script>
+  <script src="js/game.js?v=20261225"></script>
+  <script src="js/render.js?v=20261225"></script>
+  <script src="js/main.js?v=20261225"></script>
 </body>
 </html>
