@@ -637,6 +637,8 @@ function triggerGameOver(reasonText) {
   // Cegah game over ganda dalam satu frame (misal lantai runtuh + tertabrak bersamaan)
   if (state.gameOver) return;
   state.gameOver = true;
+  // Sasaran satu sesi 5 kata.
+  if (window.OFI && state.wordsCompleted) OFI.selesai(state.wordsCompleted, Math.max(5, state.wordsCompleted), 'kata');
   playSFX("game_over"); // 3 nada turun pelan & stop BGM
   document.getElementById("gameOverReason").textContent = reasonText;
   document.getElementById("finalScoreText").textContent = state.score;
